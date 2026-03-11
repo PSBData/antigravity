@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tiktok-cyan: #00f2fe;
+  --color-tiktok-magenta: #fe0979;
+  --color-tiktok-dark: #010101;
+  --color-tiktok-gray: #121212;
+  --color-tiktok-lightGray: #2A2A2A;
+}
+
+@layer base {
+  body {
+    @apply bg-tiktok-dark text-white font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-glow-cyan {
+    text-shadow: 0 0 10px rgba(0, 242, 254, 0.7), 0 0 20px rgba(0, 242, 254, 0.5);
+  }
+  .text-glow-magenta {
+    text-shadow: 0 0 10px rgba(254, 9, 121, 0.7), 0 0 20px rgba(254, 9, 121, 0.5);
+  }
+  .glow-cyan {
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.5);
+  }
+  .glow-magenta {
+    box-shadow: 0 0 10px rgba(254, 9, 121, 0.5);
+  }
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #121212;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #fe0979;
+}
